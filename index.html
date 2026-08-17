@@ -1,0 +1,153 @@
+
+
+       
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula HTML Básico</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      
+        #conteudo{
+            color: green;
+            
+        }
+        .texto{
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+            <h1 style="color: blue;background-color: yellow;">Aula HTML Básico</h1>
+            <p>Bem vindo ao mundo do Desenvolvimento web! HTML é a linguagem de marcação 
+                usada para estruturar páginas na internet.
+            </p>
+            <h2> o que é HTML</h2>
+            <p>
+                <strong id="conteudo">HTML</strong>(Hypertext Markup Language) não é uma linguagem de programação,
+                mas sim de <strong class="texto">marcação</strong>
+                Usamos "tags" para dizer ao navegador como organizar o conteúdo: título, parágrafos,
+                 imagens, links, etc.
+            </p>
+
+         <h2>Estrutura básica de um documento HTML</h2>
+         <p>todo arquivo html segue essa estrutura mínima </p>
+
+         <pre>
+            &lt;!DOCTYPE html&gt;
+            &lt;html lang="pt-br"&gt;
+                &lt;head&gt;
+                    &lt;meta charset="UTF-8"&gt;
+                    &lt;meta name="viewport" content="width=device-width, 
+                    initial-scale=1.0"&gt;
+                    &lt;title&gt;Título da Página&lt;/title&gt;
+                &lt;/head&gt;
+                &lt;body&gt;
+                    Conteúdo da página
+                &lt;/body&gt;
+            &lt;/html&gt;
+         </pre>
+
+            <ul>
+                <li> <code> &lt;!DOCTYPE html&gt;</code> ==> Declara que é um documento HTML5.</li>
+                <li> <code> &lt;html&gt;</code> ==> Elemento raiz da página.</li>
+                <li> <code> &lt;head&gt;</code> ==> Contém metadados, como título e links para CSS.</li>
+                <li> <code> &lt;body&gt;</code> ==> Contém o conteúdo visível da página.</li>
+            </ul>
+<h2>Tags de Título e Parágrafo</h2>
+
+<p>
+    Usamos <code>&lt;h1&gt;</code> para definir o título principal da página.
+</p>
+
+<div class="exemplo">
+    <h3>Exemplo:</h3>
+    <pre>
+        &lt;h1&gt;Título Principal&lt;/h1&gt;
+        &lt;p&gt;Este é um parágrafo.&lt;/p&gt;
+    </pre>
+</div>
+
+<h2>Links (âncoras)</h2>
+<p>
+    Para criar links, usamos a tag <code>&lt;a&gt;</code> com o atributo <code>href</code>.
+</p>
+
+<div class="exemplo">
+    <h3>Exemplo:</h3>
+    <pre>
+        &lt;a href="https://www.google.com"&gt;Visitar Google&lt;/a&gt;
+    </pre>
+    <p>
+        <a href="https://www.google.com">Visitar Google</a>
+    </p>
+</div>
+
+<h2>Imagens</h2>
+<p>
+    Para inserir imagens, usamos a tag <code>&lt;img&gt;</code> com o atributo <code>src</code>.
+</p>
+    
+<div class="exemplo">
+    <h3>Exemplo:</h3>
+    <pre>
+      &lt;img src="https://via.placeholder.com/150" alt="Imagem de exemplo"&gt;
+    </pre>
+    <center><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs2OrgV4lNjB4BYOdG9GOia1ykdoVXdyqzutPT6MONug&s=10" alt="Imagem de exemplo"></center>
+
+</div>
+
+<h2>Lista</h2>
+<p>
+    Podemos criar listas ordenadas e não ordenadas usando as Tags
+    <code> &lt;ol&gt;</code> e <code> &lt;ul&gt;</code>.
+</p>
+
+<div class="exemplo">
+<pre>
+        &lt;ul&gt;
+            &lt;li&gt;Item 1&lt;/li&gt;
+            &lt;li&gt;Item 2&lt;/li&gt;
+            &lt;li&gt;Item 3&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;ol&gt;
+            &lt;li&gt;Primeiro&lt;/li&gt;
+            &lt;li&gt;Segundo&lt;/li&gt;
+            &lt;li&gt;Terceiro&lt;/li&gt;
+        &lt;/ol&gt;
+    </pre>
+
+</div>
+            
+    <pre>
+        <h4>Listas de compras(não ordenadas)</h4>
+        <ul>
+           <li>Arroz</li>
+           <li>Feijão</li>
+           <li> Macarrão</li>        
+        </ul>
+        <h4>Listas de tarefas ordenadas</h4>
+           <ol>
+            <li>Estuda HTML</li>
+            <li>Paraticar CSS</li>
+            <li>Aprender JavaScript</li>
+           </ol>
+
+    </pre>
+<h2>Divisões e organizações</h2>
+<p>
+    A tag <code>&ltdiv&gt</code> é usada para agrupar Elementoe criar seções na página.
+</p>
+<p>
+    A tag <code>&ltspan&gt</code> é usada para estilizar partes de texto dentro de um Elemento
+</p>
+    
+</body>
+</html>
+
+
